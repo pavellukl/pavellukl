@@ -8,8 +8,8 @@ frontends, and most recently the Go backend of a tournament platform. That code 
 repositories.
 
 At university and in my own projects I work lower in the stack: C and C++, OpenGL, networking and testing. My
-master's thesis is an LLM pipeline in Python that turns natural-language software requirements into formal
-specifications; its repository is private.
+master's thesis is an LLM pipeline that turns natural-language software requirements into formal specifications.
+Its repository is private.
 
 ### Public repositories
 
